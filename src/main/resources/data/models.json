@@ -1,0 +1,102 @@
+[
+  {
+    "company": "OpenAI",
+    "model": "GPT-4.1",
+    "context_window_size": 1048576
+  },
+  {
+    "company": "OpenAI",
+    "model": "GPT-4.1-mini",
+    "context_window_size": 1048576
+  },
+  {
+    "company": "OpenAI",
+    "model": "GPT-4o",
+    "context_window_size": 128000
+  },
+  {
+    "company": "OpenAI",
+    "model": "GPT-4o-mini",
+    "context_window_size": 128000
+  },
+  {
+    "company": "OpenAI",
+    "model": "o1",
+    "context_window_size": 200000
+  },
+  {
+    "company": "OpenAI",
+    "model": "o1-mini",
+    "context_window_size": 128000
+  },
+  {
+    "company": "OpenAI",
+    "model": "GPT-5",
+    "context_window_size": 400000
+  },
+  {
+    "company": "Anthropic",
+    "model": "Claude 3.7 Sonnet",
+    "context_window_size": 200000
+  },
+  {
+    "company": "Anthropic",
+    "model": "Claude Sonnet 4*",
+    "context_window_size": 1000000
+  },
+  {
+    "company": "Google",
+    "model": "Gemini 1.5 Pro",
+    "context_window_size": 1000000
+  },
+  {
+    "company": "Google",
+    "model": "Gemini 2.5 Pro",
+    "context_window_size": 1000000
+  },
+  {
+    "company": "Meta AI",
+    "model": "Llama 3.1 405B",
+    "context_window_size": 128000
+  },
+  {
+    "company": "Meta AI",
+    "model": "Llama 4 Scout",
+    "context_window_size": 10000000
+  },
+  {
+    "company": "Mistral AI",
+    "model": "Mistral Large 2",
+    "context_window_size": 128000
+  },
+  {
+    "company": "Cohere",
+    "model": "Command R+",
+    "context_window_size": 128000
+  },
+  {
+    "company": "AI21 Labs",
+    "model": "Jamba 1.5 Large",
+    "context_window_size": 256000
+  },
+  {
+    "company": "xAI",
+    "model": "Grok 4",
+    "context_window_size": 256000
+  },
+  {
+    "company": "Alibaba Cloud",
+    "model": "Qwen 3",
+    "context_window_size": 128000
+  },
+  {
+    "company": "DeepSeek",
+    "model": "DeepSeek R1",
+    "context_window_size": 128000
+  },
+  {
+    "company": "OpenAI",
+    "model": "GPT-3.5-turbo",
+    "context_window_size": 16385
+  }
+]

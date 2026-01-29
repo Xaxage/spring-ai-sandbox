@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: spring-io-mcp
+  main:
+    web-application-type: none
+    banner-mode: off
+  ai:
+    mcp:
+      server:
+        stdio: true
+        name: spring-io-2025
+        version: 1.0.0
+        enabled: true
+
+
+logging:
+  level:
+    root: off

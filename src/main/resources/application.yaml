@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: spring-ai-sandbox
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: gpt-4o
+          max-tokens: 5000
+    chat:
+      client:
+        enabled: false
